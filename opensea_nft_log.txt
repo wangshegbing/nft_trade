@@ -1,0 +1,16 @@
+[2025-08-03 08:24:38] ✅ 检测到 0 个NFT，开始挂单任务
+[2025-08-03 08:24:49] ⚠️ 无法获取floor价
+[2025-08-03 08:26:01] ⚠️ 无法获取floor价
+[2025-08-03 08:27:12] ⚠️ 无法获取floor价
+[2025-08-03 08:28:23] ⚠️ 无法获取floor价
+[2025-08-03 08:29:09] ⚠️ 钱包无NFT或请求为空，原始返回: {"message": "no Route matched with those values"}
+[2025-08-03 08:29:09] ✅ 检测到 0 个NFT，开始挂单任务
+[2025-08-03 08:29:09] ⚠️ 钱包无NFT或请求为空，原始返回: {"message": "no Route matched with those values"}
+[2025-08-03 08:29:20] ⚠️ 未找到floor价信息，原始返回: {"errors": ["Internal server error"]}
+[2025-08-03 08:29:20] ⚠️ 无法获取floor价
+[2025-08-03 08:30:21] ⚠️ 钱包无NFT或请求为空，原始返回: {"message": "no Route matched with those values"}
+[2025-08-03 08:30:31] ⚠️ 未找到floor价信息，原始返回: {"errors": ["Internal server error"]}
+[2025-08-03 08:30:31] ⚠️ 无法获取floor价
+[2025-08-03 08:31:32] ⚠️ 钱包无NFT或请求为空，原始返回: {"message": "no Route matched with those values"}
+[2025-08-03 08:31:43] ⚠️ 未找到floor价信息，原始返回: {"errors": ["Internal server error"]}
+[2025-08-03 08:31:43] ⚠️ 无法获取floor价
